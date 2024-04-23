@@ -12,7 +12,7 @@ Add Milestone Info Here\
 0 No system integration.\
 1 Has some sensor integration details but not for the whole system.\
 2 Has full sensor integration details for the entire system.\
-**Wireless Network Communications**
+**Wireless Network Communications**\
 0 No consideration for wireless network communications.\
 1 Has an overview of the wireless network communication but not a message
 protocol diagram.\
