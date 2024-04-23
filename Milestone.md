@@ -1,9 +1,14 @@
-Add Milestone Info Here\
+Add Milestone Info Here
+
+Lewis L: Project Description 
+Lewis Y: Block diagrams / message protocol diagrams
+Brianna: KPIs + Pyramid
+Jake: Sensor Integration
 
 **Project System Overview**\
 0 No or the block diagram is not sufficient.\
 1 Has a block diagram but has shortfalls or errors.\
-2 Has a well-thought-out block diagram.\
+2 Has a well-thought-out block diagram.\ 
 **DIKW Pyramid Abstraction**\
 0 No or limited DIKW Pyramid abstraction.\
 1 Has a DIKW Pyramid abstraction but has shortfalls or errors.\
