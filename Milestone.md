@@ -1,9 +1,9 @@
 Add Milestone Info Here
 
-Lewis L: Project Description 
-Lewis Y: Block diagrams / message protocol diagrams
-Brianna: KPIs + Pyramid
-Jake: Sensor Integration
+Lewis L: Project Description\
+Lewis Y: Block diagrams / message protocol diagrams\
+Brianna: KPIs + Pyramid\
+Jake: Sensor Integration\
 
 **Project System Overview**\
 0 No or the block diagram is not sufficient.\
