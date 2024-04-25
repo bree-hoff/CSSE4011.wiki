@@ -4,7 +4,8 @@
 
 # System Overview
 Draft Block Diagram
-![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/047db694-0217-4754-b32e-0d1587961a35)
+![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/b529ba2e-386d-4c32-83e3-57e4850f7780)
+
 
 # Sensor Integration
 
