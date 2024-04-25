@@ -28,7 +28,7 @@ The Nordic Thingy:52 uses the nRF52832 Bluetooth 5 SoC to connect to the base no
 
 ### Webcam
 
-The built-in computer webcam will be used to capture video for the gesture recognition function. A Machine Learning algortihm will be implemented to process the video captured by the webcam and correlate a gesture with a command in the game. Machine Learning will be implemented on the PC and the data will be sent to the base node via UART for processing. If necessary, a USB webcam will be used to improve the quality of the video.
+The built-in computer webcam will be used to capture video for the gesture recognition function. A Machine Learning algortihm will be implemented to process the video captured by the webcam and correlate a gesture with a command in the game. Machine Learning will be implemented on the PC and the data will be sent to the base node via USB-UART for processing. If necessary, a USB webcam will be used to improve the quality of the video.
 
 # Wireless Network Communications
 
