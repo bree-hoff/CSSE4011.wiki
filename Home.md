@@ -36,5 +36,5 @@ The built-in computer webcam will be used to capture video for the gesture recog
 ### System Sensor Integration
 
 The figure below shows the overall system integration and all sensors are outlined with a blue dashed box.
-![system_integration]("C:\Users\jake-\OneDrive\Desktop\Uni\2024\CSSE4011\Project\schematics\system_integration.png")
+
 ![System_integration](figures/system_integration.png)  
