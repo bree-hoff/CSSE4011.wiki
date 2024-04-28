@@ -59,6 +59,8 @@ The network topology will be set out as follows:
 
 # Algorithms Schemes
 * Machine learning for the gesture recognition
+ - fastai: A high-level deep learning library for simplifying training fast and accurate neural nets
+ - mediapipe: Builds machine learning pipelines for real-time detection of pose detection, hand tracking, and object recognition.
 * Time synchronization (two ultrasonic nodes plus the gestures)
 
 # KPIs
