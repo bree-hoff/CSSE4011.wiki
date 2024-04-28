@@ -12,5 +12,7 @@
 * Initial AI model trained and built to detect a range of gestures from the Hagrid dataset
 * Issues remain in the differentiation between different gestures, so potentially more optimisation/ a smaller batch size would be beneficial.
 ![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/59d41d51-0b09-4582-bd41-cca575d08f5d)
+<img width="612" alt="image" src="https://github.com/bree-hoff/CSSE4011/assets/111101248/e111e82e-c2df-4760-884b-01b573470047">
+
 
 ***
