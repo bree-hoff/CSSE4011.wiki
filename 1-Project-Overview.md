@@ -55,7 +55,7 @@ The network topology will be set out as follows:
 * The communication between the Thingy:52 and nRF52840 DK will be Bluetooth Low Energy(BLE), making use of the iBeacon protocol, a single beacon will be broadcast at the press of the button. As very little data is transmitted, the over air rate of 1Mbit/s which BLE provides is more then sufficient. It is noted that for the game to run well the latency between button press and the detection of a button press on the nRF52840 DK must be very low, thus, a scanning rate of 30ms (lowest possible value) is required on the nRF52840 DK. 
 * For the serial connection between the PC and the nRF52840 DK Google's Protocol Buffers data format will be employed with the use of the  [Nanopb](https://jpa.kapsi.fi/nanopb/) library. A baudrate of 115200 will be sufficient.   
 * The HID packets formatted using the defined HID standard protocol will sent over serial, a baudrate of 115200 is again sufficient. The HID packets if formatted correctly will be picked up and executed by the computers build in driver 
-* IoT MQTT Broker will be used for the transfer of ranging and time data from the two ultrasonic nodes to the PC. As again very little data is being transferred, high data rate are not necessary required.  
+* IoT MQTT Broker will be used for the transfer of ranging and time data from the two ultrasonic nodes to the PC. As very little data is being transferred, a high data rate are not necessarily required.  
 ## Message Protocol Diagram
 ![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/f800e53e-5846-48d0-8d27-13d7176809d5)
 
