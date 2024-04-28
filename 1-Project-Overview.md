@@ -17,7 +17,8 @@ Through these three sensor inputs and the resulting HID interface packets, we ho
 # Key Performance Indicators
 
 # System Overview
-The serial connection between nRF52840 DK and the PC, will be utilised to send HID packets, these packets will be picked up and parsed by the computer's HID driver. Protocol buffers (Nanopb) will be utilised for all other serial communications between the PC and nRF52840 DK.  
+The serial connection between nRF52840 DK and the PC, will be utilised to send HID packets, these packets will be picked up and parsed by the computer's HID driver. Protocol buffers (Nanopb) will be utilised for all other serial communications between the PC and nRF52840 DK. 
+## Hardware Architecture - System Block Diagram 
 ![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/a48777d0-8fad-40fa-a962-4487f062936c)
 
 
@@ -46,6 +47,13 @@ The Nordic Thingy:52 uses the nRF52832 Bluetooth 5 SoC to connect to the base no
 The built-in computer webcam will be used to capture video for the gesture recognition function. A Machine Learning algortihm will be implemented to process the video captured by the webcam and correlate a gesture with a command in the game. Machine Learning will be implemented on the PC and the data will be sent to the base node via USB-UART for processing. If necessary, a USB webcam will be used to improve the quality of the video.
 
 # Wireless Network Communications
+The network topology will be sent out as follows: 
+* The communication between the Thingy:52 and nRF52840 DK will be Bluetooth Low Energy(BLE), making use of the iBeacon protocol, a single beacon will be broadcast at the press of the button. As very little data is transmitted, over air rate of 1Mbit/s which provides BLE is more then sufficient. It is noted that for the game to run well the latency between button press and the detection of a button press on the nRF52840 DK must be very low, thus, a scanning rate of 30ms (lowest possible value) is required on the nRF52840 DK. 
+* For the serial connection between the PC and the nRF52840 DK Google's Protocol Buffers data format will be employed with the use of the  Nanopb(https://jpa.kapsi.fi/nanopb/) library. A baudrate of 115200 will be sufficient.   
+*
+*
+## Message Protocol Diagram
+![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/f800e53e-5846-48d0-8d27-13d7176809d5)
 
 # Algorithms Schemes
 
