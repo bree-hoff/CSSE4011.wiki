@@ -6,7 +6,7 @@
 * Code started for the push button and BLE communications between the thingy52 and base node 
 ***
 
-** 29/4/2024 - Initial AI detection code development **
+**29/4/2024 - Initial AI detection code development**
 
 * Hand detection in each frame of webcam video completed using media pipe library
 * Initial AI model trained and built to detect a range of gestures from the Hagrid dataset
