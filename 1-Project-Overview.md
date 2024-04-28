@@ -63,4 +63,13 @@ The network topology will be set out as follows:
 * Machine learning for the gesture recognition
 * Time synchronization (two ultrasonic nodes plus the gestures)
 
+# KPIs
+1. Accuracy: Measures the likelihood of detecting a gesture or movement correctly. The ML gesture recognition of this model should be at least 60% accurate. The movement detection via the ultrasonic sensors should be at least 80% accurate. Button press detection via the Thingy:52 must be at least 95% accurate.
+2. Latency (Sensors):  Measures the time taken for the ultrasonic sensors, webcam and Thingy:52 to detect movement, gestures and button presses. The ultrasonic sensors should detect movement in a timely manner, with a minimum of 10 samples per second. The gesture processing should run at a minimum of 5 frames per second, in high-computing conditions.
+3. Latency (GUI & Communications):  Measures the time taken for the HID packets and information to appear on the GUI and Minecraft interface. A maximum 2 second latency should be exhibited during MQTT and Bluetooth packets delivery from sensor to base node to GUI.
+4. Reliability: Measures the ability of the system to measure gesture and movement for environmental robustness, particularly in low-light conditions, high-activity areas, and across a variety of different subjects. A minimum 20% variation between users should be accepted, and 30% variation for diffferent environmental conditions.
+5. Display: Measures the timely update rate of the GUI, and success of the Minecraft interface to detect all HID packets sent.
+6. User Experience: Measures the user's satisfaction with the game and its interface. Measured using a collection of data from the review portion of the GUI.
+
 # DIKW Pyramid
+![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/90990aa1-4a58-4269-afb2-8058a9e1cda9)
