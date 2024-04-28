@@ -17,8 +17,8 @@ Through these three sensor inputs and the resulting HID interface packets, we ho
 # Key Performance Indicators
 
 # System Overview
-Draft Block Diagram
-![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/b529ba2e-386d-4c32-83e3-57e4850f7780)
+The serial connection between nRF52840 DK and the PC, will be utilised to send HID packets, these packets will be picked up and parsed by the computer's HID driver. Protocol buffers (Nanopb) will be utilised for all other serial communications between the PC and nRF52840 DK.  
+![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/a48777d0-8fad-40fa-a962-4487f062936c)
 
 
 # Sensor Integration
