@@ -1,5 +1,19 @@
 # Description 
 
+Team Tellus-Teal has nominated our own, independent project based on the knowledge and technologies we have gained familiarity with across the labs. By combining ultrasonic localisation, machine learning through computer vision, Bluetooth communications, networking over Wi-Fi and widely used system protocols, we intend to develop a 3D, real-life Minecraft controller. 
+
+Minecraft is a massively popular sandbox game where a user can control an in-game avatar (most famously the iconic 'Steve') to explore and interact with the cuboid world around him. Typically, input is relayed through keyboard and mouse, with the majority of actions including navigation, special actions and inventory management occurring through the keyboard while direction and item usage occurs through the mouse. We intend to replace both these forms of human interface with the real-time movement of a human, so as the user steps through predefined movements and gestures, Steve replicates these actions in Minecraft! 
+
+To achieve this goal, we will need to gather spatial information for movement, action information through gestures and item usage through a button click on a remotely deployed embedded platform. This information will be interpreted through an embedded platform, the nRF52840 DK board, which will send HID packets to a PC running an active Minecraft session for simulation of keyboard and mouse input based on sensor readings. 
+
+To implement the spatial information, two ultrasonic sensors will be set up in perpendicular directions, forming an 'X' and 'Y' axis to track the lower body of the user. As the user steps forward, sideways or backward, a localisation algorithm integrating these two sensors can track the position of the user, and thus which corresponding key to be sent (i.e. sensor Y low, sensor X high - stepped forward, hold down 'W' through HID packets, etc.). 
+
+To implement the item usage, the on-board button on the Thingy:52 will be used. The Thingy:52 will transmit the button-press to the nRF52840, which will parse it as a 'left-click' when outputting its HID packet. 
+
+To implement the gesture recognition, a laptop face camera will be used. This camera will track the movement of the user's arms and hands using a machine learning algorithm and output a variety of other key actions over serial to the nrf board, which will then interpret this information, integrate it into its other sensor readings and output the corresponding HID packet. Examples of actions that will be mapped to gestures include 'swiping' to change the direction Steve faces, lifting both hands to indicate jumping and more. 
+
+Through these three sensor inputs and the resulting HID interface packets, we hope to create a robust, reliable and precise system that allows effective and real-time control of the important actions Steve can execute in his Minecraft world. 
+
 # Key Performance Indicators
 
 # System Overview
@@ -25,11 +39,11 @@ The two ultrasonic sensors are integrated with the M5 Core2 to broadcast locatio
 
 ### Thingy:52
 
-The Nordic Thingy:52 uses the nRF52832 Bluetooth 5 SoC to connect to the base node. The project will use the Thingy:52's integrated push button for performing actions in the game. The Thingy:52 will transmit the push button status to the base node where it will be processed and sent to the game as a command in the form of a HID packet.
+The Nordic Thingy:52 uses the nRF52832 Bluetooth 5 SoC to connect to the base node. The project will use the Thingy:52's integrated push button for performing actions in the game. The Thingy:52 will tramsit the push button status to the base node where it will be processed and sent to the game as a command in the form of a HID packet.
 
 ### Webcam
 
-The built-in computer webcam will be used to capture video for the gesture recognition function. A Machine Learning algorithm will be implemented to process the video captured by the webcam and correlate a gesture with a command in the game. Machine Learning will be implemented on the PC and the data will be sent to the base node via USB-UART for processing. If necessary, a USB webcam will be used to improve the quality of the video.
+The built-in computer webcam will be used to capture video for the gesture recognition function. A Machine Learning algortihm will be implemented to process the video captured by the webcam and correlate a gesture with a command in the game. Machine Learning will be implemented on the PC and the data will be sent to the base node via USB-UART for processing. If necessary, a USB webcam will be used to improve the quality of the video.
 
 # Wireless Network Communications
 
