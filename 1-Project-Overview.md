@@ -56,5 +56,7 @@ The network topology will be set out as follows:
 ![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/f800e53e-5846-48d0-8d27-13d7176809d5)
 
 # Algorithms Schemes
+* Machine learning for the gesture recognition
+* Time synchronization (two ultrasonic nodes plus the gestures)
 
 # DIKW Pyramid
