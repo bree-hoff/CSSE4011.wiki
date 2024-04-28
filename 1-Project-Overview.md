@@ -47,11 +47,11 @@ The Nordic Thingy:52 uses the nRF52832 Bluetooth 5 SoC to connect to the base no
 The built-in computer webcam will be used to capture video for the gesture recognition function. A Machine Learning algortihm will be implemented to process the video captured by the webcam and correlate a gesture with a command in the game. Machine Learning will be implemented on the PC and the data will be sent to the base node via USB-UART for processing. If necessary, a USB webcam will be used to improve the quality of the video.
 
 # Wireless Network Communications
-The network topology will be sent out as follows: 
-* The communication between the Thingy:52 and nRF52840 DK will be Bluetooth Low Energy(BLE), making use of the iBeacon protocol, a single beacon will be broadcast at the press of the button. As very little data is transmitted, over air rate of 1Mbit/s which provides BLE is more then sufficient. It is noted that for the game to run well the latency between button press and the detection of a button press on the nRF52840 DK must be very low, thus, a scanning rate of 30ms (lowest possible value) is required on the nRF52840 DK. 
-* For the serial connection between the PC and the nRF52840 DK Google's Protocol Buffers data format will be employed with the use of the  Nanopb(https://jpa.kapsi.fi/nanopb/) library. A baudrate of 115200 will be sufficient.   
-*
-*
+The network topology will be set out as follows: 
+* The communication between the Thingy:52 and nRF52840 DK will be Bluetooth Low Energy(BLE), making use of the iBeacon protocol, a single beacon will be broadcast at the press of the button. As very little data is transmitted, the over air rate of 1Mbit/s which BLE provides is more then sufficient. It is noted that for the game to run well the latency between button press and the detection of a button press on the nRF52840 DK must be very low, thus, a scanning rate of 30ms (lowest possible value) is required on the nRF52840 DK. 
+* For the serial connection between the PC and the nRF52840 DK Google's Protocol Buffers data format will be employed with the use of the  [Nanopb](https://jpa.kapsi.fi/nanopb/) library. A baudrate of 115200 will be sufficient.   
+* The HID packets formatted using the defined HID standard protocol will sent over serial, a baudrate of 115200 is again sufficient. The HID packets if formatted correctly will be picked up and executed by the computers build in driver 
+* IoT MQTT Broker will be used for the transfer of ranging and time data from the two ultrasonic nodes to the PC. As again very little data is being transferred, high data rate are not necessary required.  
 ## Message Protocol Diagram
 ![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/f800e53e-5846-48d0-8d27-13d7176809d5)
 
