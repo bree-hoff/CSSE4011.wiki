@@ -14,8 +14,6 @@ To implement the gesture recognition, a laptop face camera will be used. This ca
 
 Through these three sensor inputs and the resulting HID interface packets, we hope to create a robust, reliable and precise system that allows effective and real-time control of the important actions Steve can execute in his Minecraft world. 
 
-# Key Performance Indicators
-
 # System Overview
 The serial connection between nRF52840 DK and the PC, will be utilised to send HID packets, these packets will be picked up and parsed by the computer's HID driver. Protocol buffers (Nanopb) will be utilised for all other serial communications between the PC and nRF52840 DK. 
 ## Hardware Architecture - System Block Diagram 
