@@ -17,3 +17,14 @@
 
 
 ***
+
+**12/5/2024 - Thingy52 Firmware Completed**
+
+* Onboard pushbutton setup with debouncing  
+* Pushbutton status broadcasted using the Eddystone UID framework 
+* Pushbutton press toggles the last byte in broadcasted beacon 
+
+![IMG_5437](https://github.com/bree-hoff/CSSE4011/assets/167733609/54f61a1c-9e52-49e0-aca8-feede52d46a8)
+![IMG_5436](https://github.com/bree-hoff/CSSE4011/assets/167733609/977336a6-0a29-4041-b321-d3850ec71f1d)
+
+***
