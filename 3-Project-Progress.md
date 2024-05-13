@@ -29,7 +29,7 @@
 
 ***
 
-**13/5/2024 - Protocol Buffers **
+**13/5/2024 - Protocol Buffers**
 
 * The message structure for the protocol buffers between the base and the PC setup and compiled 
 * Basic code written on the python side (PC) to encode and send the message
