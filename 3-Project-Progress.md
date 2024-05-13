@@ -28,3 +28,11 @@
 ![IMG_5436](https://github.com/bree-hoff/CSSE4011/assets/167733609/977336a6-0a29-4041-b321-d3850ec71f1d)
 
 ***
+
+**13/5/2024 - Protocol Buffers **
+
+* The message structure for the protocol buffers between the base and the PC setup and compiled 
+* Basic code written on the python side (PC) to encode and send the message
+* Basic code developed on the nRF side (base) to decode the sent message 
+
+***
