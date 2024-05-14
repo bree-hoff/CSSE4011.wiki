@@ -41,6 +41,7 @@
 
 * The firmware for receiving the BLE packets on the base node was completed
 * Able to detected button presses from the Thingy:52 straight away on the base node
+
 ![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/0dce8974-4afc-4503-b662-d04f863363cc)
 
 ***
