@@ -53,3 +53,11 @@
 * The data is formatted as follows: "a b c". Where a = x or y, b = distance (cm), c = direction of movement (1, 0, -1)
 
 ***
+
+**14/5/2024 - HID Packet and Protocol Buffers Interfacing
+
+* The HID code for the base node has been completed. This includes the infrastructure around establishing and maintaining the USB connection, and the protocol to flush different Minecraft-appropriate commands through HID devices (such as clicks on a mouse and different keyboard presses). 
+* Peripherals have been integrated into this HID system. The system is highly extendable to other devices as all devices simply populate an event queue that is then handled by the HID system. 
+* Currently integrated systems include Bluetooth Eddystone communications from the Thingy:52 and nanopb communications from the PC (communicating ultrasonic and gesture information). 
+
+***
