@@ -45,3 +45,11 @@
 ![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/0dce8974-4afc-4503-b662-d04f863363cc)
 
 ***
+
+**14/5/2024 - Ultrasonic Sensors Implementation**
+
+* The code for the two m5 core2's has been completed
+* The ultrasonic sensors use the m5's to send distance information over MQTT to the PC
+* The data is formatted as follows: "a b c". Where a = x or y, b = distance (cm), c = direction of movement (1, 0, -1)
+
+***
