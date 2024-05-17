@@ -50,7 +50,8 @@ The network topology will be set out as follows:
 * The HID packets formatted using the defined HID standard protocol will sent over serial, a baudrate of 115200 is again sufficient. The HID packets if formatted correctly will be picked up and executed by the computers build in driver 
 * IoT MQTT Broker will be used for the transfer of ranging and time data from the two ultrasonic nodes to the PC. As very little data is being transferred, a high data rate are not necessarily required.  
 ## Message Protocol Diagram
-![image](https://github.com/bree-hoff/CSSE4011/assets/167733609/f800e53e-5846-48d0-8d27-13d7176809d5)
+<img width="859" alt="image" src="https://github.com/bree-hoff/CSSE4011/assets/167733609/a5f737b6-6a48-4ea9-9683-9d84bdcb2af1">
+
 
 # Algorithms Schemes
 * Machine learning for the gesture recognition
