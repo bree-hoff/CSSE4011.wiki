@@ -58,6 +58,7 @@ The network topology will be set out as follows:
     * fastai: A high-level deep learning library for simplifying training fast and accurate neural nets
     * mediapipe: Builds machine learning pipelines for real-time detection of pose detection, hand tracking, and object recognition.
 * Time synchronization (two ultrasonic nodes plus the gestures)
+* Localization (localization of a person using two ultrasonic nodes) 
 
 # KPIs
 1. Accuracy: Measures the likelihood of detecting a gesture or movement correctly. The ML gesture recognition of this model should be at least 60% accurate. The movement detection via the ultrasonic sensors should be at least 80% accurate. Button press detection via the Thingy:52 must be at least 95% accurate.
