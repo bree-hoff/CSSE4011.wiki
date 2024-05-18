@@ -21,6 +21,10 @@ The serial connection between nRF52840 DK and the PC, will be utilised to send H
 
 ## Flowchart - Top Level 
 
+### Thingy:52 Firmware 
+<img width="573" alt="image" src="https://github.com/bree-hoff/CSSE4011/assets/167733609/c8bf0144-7927-47b9-bb9c-81cf847497ff">
+
+
 # Sensor Integration
 
 The base node, nRF52840 DK, will be used to process all sensor data and form HID packets to send to the PC. The two forms of communication to the base node will be Bluetooth and USB-UART.
