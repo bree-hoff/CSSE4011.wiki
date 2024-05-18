@@ -61,3 +61,10 @@
 * Currently integrated systems include Bluetooth Eddystone communications from the Thingy:52 and nanopb communications from the PC (communicating ultrasonic and gesture information). 
 
 ***
+
+**16/5/2024 - HID Packet Command tuning**
+
+* Tuned the HID command interpretation to either 'hold down' or 'click' depending on the command. 
+* Event queue populated from the nanopb message based on timing. 
+
+***
