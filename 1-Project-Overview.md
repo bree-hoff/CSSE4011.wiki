@@ -27,6 +27,8 @@ The serial connection between nRF52840 DK and the PC, will be utilised to send H
 ### Base Node Firmware
 <img width="737" alt="image" src="https://github.com/bree-hoff/CSSE4011/assets/167733609/e4fe9921-946b-4d5f-943a-d393367848fe">
 
+### PC Software
+![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/5f801e42-a8ef-42be-82c3-d5540407ab42)
 
 # Sensor Integration
 
