@@ -79,3 +79,7 @@ Gestures:
 * Three : 3
 * Four : 4
 * Palm (five) : 5
+
+## References
+ML training was done with reference to the following Jupyter notebook:
+Howard, J. (2022) Is it a bird? Creating a model from your own data, Kaggle. Available at: https://www.kaggle.com/code/jhoward/is-it-a-bird-creating-a-model-from-your-own-data (Accessed: 05 May 2024). 
