@@ -8,7 +8,7 @@ Through qualitative observation, the movement accuracy exceeded the 80% KPI init
 ## BLE Button Press Accuracy
 Timing the response time is difficult as the Thingy:52 clock is not synchronised with the GUI application, but through qualitative observation the button response is registered very quickly on the Minecraft interface, due to a fast scanning time (scanning every 60ms) and transmit time (transmitting every ~150ms). Evidence of the button press can be seen in Video 2. 
 
-#Latency (Sensors)
+# Latency (Sensors)
 ## Webcam Gesture Detection Latency
 Each frame is processed to retrieve the gesture prediction. The frame rate - including processing - is approximately 8 frames per second, as seen below. Note that the time shown is produced from the time.time() function and as such, is displayed in seconds.
 
@@ -19,16 +19,16 @@ The sample rate of the ultrasonic sensor is about 5 samples per second. Note tha
 
 <img src="https://github.com/bree-hoff/CSSE4011/assets/111101248/0aebb668-5718-4ba6-8f09-5ce69d8cc087" alt="ultransonic latency" width="30%">
 
-#Latency (GUI & Communications)
+# Latency (GUI & Communications)
 It is difficult to interpret the precise timing of HID packet arrivals as they are intercepted through hardware and not available to normal serial interfaces. However, through observation and use of the interface and Minecraft, it was observed that once inputs had updated on the interface they were very quickly reflected by a corresponding HID packet and therefore action in Minecraft. 
 
-#Reliability
+# Reliability
 Qualitatively, the gesture recognition was tested in a number of different environments, including with busy backgrounds (the Dorothy Hill library), quiet backgrounds (a blank wall) and different lighting (dark Advanced Engineering classroom and illuminated testing setup with many lights around it). Multiple different members of the group successfully used the interface with no issues. 
 
-#Display
+# Display
 The GUI updates quickly, reflecting the positional changes of the user in the ultrasonic grid. There is no noticeable impact on the latency or frame rate speed of Minecraft and the HID packets are correctly interpreted as their corresponding Minecraft action. 
 
-#User Experience
+# User Experience
 User satisfaction is high as it is enjoyable to watch Steve mirror the users actions in real time. See Figure 1 for a depiction of the review section of the GUI alongside other GUI elements. 
 
 # Video Demonstrations
