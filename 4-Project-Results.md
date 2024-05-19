@@ -3,10 +3,10 @@
 Through qualitative observation, in good conditions, the misclassification rate was particularly low and the gestures were accurately classified ~90% of the time. Like/dislike and stop/stop_inverted returned the lowest accuracy. At a distance, the likelihood of hand detection (not the gesture classification/prediction) was reduced. The high accuracy of the gesture and button press detection can be seen in Video 2: "Minecraft Gesture and Button Press Detection" below.   
 
 ## Ultrasonic Movement Accuracy
-Through qualitative observation, the movement accuracy exceeded the 80% KPI initially , as seen in Video 1: "Minecraft Movement Detection" below.
+Through qualitative observation, the movement accuracy exceeded the 80% KPI initially, as seen in Video 1: "Minecraft Movement Detection" below.
 
 ## BLE Button Press Accuracy
-Through qualitative observation, 
+Timing the response time is difficult as the Thingy:52 clock is not synchronised with the GUI application, but through qualitative observation the button response is registered very quickly on the Minecraft interface, due to a fast scanning time (scanning every 60ms) and transmit time (transmitting every ~150ms). Evidence of the button press can be seen in Video 2. 
 
 #Latency (Sensors)
 ## Webcam Gesture Detection Latency
@@ -20,13 +20,16 @@ The sample rate of the ultrasonic sensor is about 5 samples per second. Note tha
 <img src="https://github.com/bree-hoff/CSSE4011/assets/111101248/0aebb668-5718-4ba6-8f09-5ce69d8cc087" alt="ultransonic latency" width="30%">
 
 #Latency (GUI & Communications)
-
+It is difficult to interpret the precise timing of HID packet arrivals as they are intercepted through hardware and not available to normal serial interfaces. However, through observation and use of the interface and Minecraft, it was observed that once inputs had updated on the interface they were very quickly reflected by a corresponding HID packet and therefore action in Minecraft. 
 
 #Reliability
+Qualitatively, the gesture recognition was tested in a number of different environments, including with busy backgrounds (the Dorothy Hill library), quiet backgrounds (a blank wall) and different lighting (dark Advanced Engineering classroom and illuminated testing setup with many lights around it). Multiple different members of the group successfully used the interface with no issues. 
 
 #Display
+The GUI updates quickly, reflecting the positional changes of the user in the ultrasonic grid. There is no noticeable impact on the latency or frame rate speed of Minecraft and the HID packets are correctly interpreted as their corresponding Minecraft action. 
 
 #User Experience
+User satisfaction is high as it is enjoyable to watch Steve mirror the users actions in real time. See Figure 1 for a depiction of the review section of the GUI alongside other GUI elements. 
 
 # Video Demonstrations
 Video 1: Minecraft Movement Detection
@@ -34,4 +37,7 @@ https://youtube.com/shorts/GyrAt_gNe_w?feature=share
 
 Video 2: Minecraft Gesture and Button Press Detection
 https://youtube.com/shorts/0XRSQcJxXf4
+
+# GUI
+Figure 1: Screenshot of GUI in Use
 
