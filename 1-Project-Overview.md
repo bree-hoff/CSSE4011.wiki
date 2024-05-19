@@ -81,3 +81,11 @@ The network topology will be set out as follows:
 
 # DIKW Pyramid
 ![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/90990aa1-4a58-4269-afb2-8058a9e1cda9)
+
+# Other
+## Lower Level PC Flowcharts
+![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/22f77a4a-654c-48c6-914f-f5608e6228c4)
+![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/b6372ada-ccad-4398-b62a-88bff82784de)
+![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/ed611ff0-3849-4f43-bb9a-aa9f471eb69b)
+![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/6aca442f-2a53-4c57-befe-766b007dd96b)
+
