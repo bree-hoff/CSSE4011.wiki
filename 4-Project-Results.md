@@ -1,4 +1,4 @@
-#Accuracy
+# Accuracy
 ## Webcam Gesture Detection Accuracy
 Through qualitative observation, in good conditions, the misclassification rate was particularly low and the gestures were accurately classified ~90% of the time. Like/dislike and stop/stop_inverted returned the lowest accuracy. At a distance, the likelihood of hand detection (not the gesture classification/prediction) was reduced. The high accuracy of the gesture and button press detection can be seen in Video 2: "Minecraft Gesture and Button Press Detection" below.   
 
