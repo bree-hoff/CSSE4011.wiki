@@ -1,5 +1,7 @@
 # Minecraft Gesture and Movement Recognition (Tellus-Teal)
 
+![442002456_1026680232146498_3402100152728033184_n](https://github.com/bree-hoff/CSSE4011/assets/42509364/f0149510-b040-4aa1-9f0d-5c6eb44959f1)
+
 ### Team Members:
 
 #### 1. Brianna Hoffman
