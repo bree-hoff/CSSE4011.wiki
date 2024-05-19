@@ -40,6 +40,7 @@ https://youtube.com/shorts/0XRSQcJxXf4
 
 # GUI
 Figure 1: Screenshot of GUI in Use
+![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/257b7c38-2181-4ff7-b71f-f01a0791545f)
 
 # Field Deployment Plan 
 ## Reconfigurability 
@@ -56,4 +57,25 @@ The system can be deployed using the following steps:
 4. Run "gui.py" to open the GUI. Setup should now be complete. 
 5. Minecraft can now be opened while HID packets are being received to control corresponding actions. 
 
-This deployment process requires only simple code flashing (and this is not even required if boards are pre-programmed), and then only a single Python file needs to be run to commence the system. This means it is highly deployable by non-project members in the field. A well-lit, low activity and simple background environment is best suited for the gesture recognition, but other environments are also usable (though accuracy may vary). 
+This deployment process requires only simple code flashing (and this is not even required if boards are pre-programmed), and then only a single Python file needs to be run to commence the system. This means it is highly deployable by non-project members in the field. A well-lit, low activity and simple background environment is best suited for the gesture recognition, but other environments are also usable (though accuracy may vary). The user actions are as follows:
+
+Movements:
+* Step forward : move forward
+* Step backward : move backward
+* Step left : move left
+* Step right : move right
+
+Thingy:52 Button:
+* Press button : right click
+
+Gestures:
+* Fist : left click
+* Stop : move mouse right
+* Stop inverted : move mouse left
+* Like : move mouse up
+* Dislike : move mouse down
+* One : 1
+* Peace (two) : 2
+* Three : 3
+* Four : 4
+* Palm (five) : 5
