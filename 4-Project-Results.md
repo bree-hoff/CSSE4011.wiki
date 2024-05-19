@@ -41,3 +41,19 @@ https://youtube.com/shorts/0XRSQcJxXf4
 # GUI
 Figure 1: Screenshot of GUI in Use
 
+# Field Deployment Plan 
+## Reconfigurability 
+* The base node implements HID control in an abstracted manner. All HID commands go through an event queue that is flushed periodically as the USB becomes available. The Bluetooth handler for the button press and the nanopb handler for gesture and ultrasonic information simply populate this HID queue when actions need to be performed. This means many other devices can easily be added to the base node by simply adding additional commands to the queue. 
+* The use of a nanopb message template is highly configurable. For example, the enum for the nanopb message type and gesture type can easily be extended with more gestures and then recompiled to reflect those changes on the embedded and Python side. 
+* The machine learning model is highly robust and can be trained with additional gestures if additional datasets are sourced. 
+* Additional button press devices can use the same Eddystone protocol to communicate with the base node, and additional ultrasonic nodes can communicate over MQTT to increase accuracy of localisation.   
+
+## Deployment Steps
+The system can be deployed using the following steps:
+1. Flash provided Zephyr code onto the Thingy:52 and nrf base node as requried. 
+2. Flash provided C++ code to the M5 ultrasonic nodes as required. 
+3. Plug the power/serial lines and USB lines of the base node into the main PC. 
+4. Run "gui.py" to open the GUI. Setup should now be complete. 
+5. Minecraft can now be opened while HID packets are being received to control corresponding actions. 
+
+This deployment process requires only simple code flashing (and this is not even required if boards are pre-programmed), and then only a single Python file needs to be run to commence the system. This means it is highly deployable by non-project members in the field. A well-lit, low activity and simple background environment is best suited for the gesture recognition, but other environments are also usable (though accuracy may vary). 
