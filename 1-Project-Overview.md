@@ -30,6 +30,9 @@ The serial connection between nRF52840 DK and the PC, will be utilised to send H
 ### PC Software
 ![image](https://github.com/bree-hoff/CSSE4011/assets/111101248/5f801e42-a8ef-42be-82c3-d5540407ab42)
 
+### M5 Core 2 Firmware
+![flowchart_m5](https://github.com/bree-hoff/CSSE4011/assets/112945855/aef1683e-ad78-404f-ae98-a210631d8173)
+
 # Sensor Integration
 
 The base node, nRF52840 DK, will be used to process all sensor data and form HID packets to send to the PC. The two forms of communication to the base node will be Bluetooth and USB-UART.
