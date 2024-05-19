@@ -93,3 +93,8 @@
 * Finally, all components were tested in conjunction with one another, which resulted in some issues with overloading the UART. This was amended.
 
 ***
+
+**19/5/2024 - Final Integration of All Components**
+Updates to the GUI, including a user feedback section, were added. The entire system was tested with a variety of users in a well-lit environment.
+
+***
